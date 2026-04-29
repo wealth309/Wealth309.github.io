@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wealth | Web Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            background: #020617;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #22c55e;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            animation: fadeIn 2s ease-in;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+        }
+
+        .hero span {
+            color: #22c55e;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            background: #22c55e;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #16a34a;
+        }
+
+        .section {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .portfolio-item {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #020617;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div><b>Wealth</b></div>
+    <div>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>I Build Websites That Grow <span>Businesses</span></h1>
+    <p>Modern, clean and powerful websites that attract customers.</p>
+
+    <a class="btn" href="https://wa.me/2349066848317">Hire Me</a>
+</div>
+
+<div class="section" id="about">
+    <h2>About Me</h2>
+    <p>
+        Hi, I’m Wealth, a web developer. I create modern and professional websites 
+        that help businesses grow and stand out online.
+    </p>
+</div>
+
+<div class="section" id="services">
+    <h2>My Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Business Websites</h3>
+            <p>Professional websites for businesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Landing Pages</h3>
+            <p>High converting sales pages.</p>
+        </div>
+
+        <div class="card">
+            <h3>Website Fixes</h3>
+            <p>Fix bugs and improve your site.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section" id="portfolio">
+    <h2>My Work</h2>
+
+    <div class="cards">
+        <div class="portfolio-item">
+            <h3>Business Website</h3>
+            <p>A clean and modern business site.</p>
+        </div>
+
+        <div class="portfolio-item">
+            <h3>Landing Page</h3>
+            <p>A high-converting product page.</p>
+        </div>
+
+        <div class="portfolio-item">
+            <h3>Portfolio Site</h3>
+            <p>A personal brand website.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section" id="contact">
+    <h2>Contact Me</h2>
+    <p>Let’s work together.</p>
+
+    <a class="btn" href="https://wa.me/2349066848317">Chat on WhatsApp</a>
+</div>
+
+<footer>
+    <p>© 2026 Wealth | Web Developer</p>
+</footer>
+
+</body>
+</html>
